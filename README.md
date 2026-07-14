@@ -1,20 +1,36 @@
 # East Africa WRFDA Radiance Data Assimilation System
 
 ## Overview
-3D-VAR data assimilation system for FengYun satellite radiance data over East Africa.
+
+A regional 3D-VAR data assimilation framework for improving numerical weather prediction over East Africa using WRF, WRFDA, CRTM, and satellite microwave radiance observations.
 
 ## Workflow
+
+The cycling system performs:
+
 1. WPS preprocessing (geogrid, ungrib, metgrid)
-2. WRF real.exe (initial/boundary conditions)
-3. 3D-VAR assimilation (GTS + FengYun MWTS/MWHS + AMSU-A)
-4. WRF forecast (6h, 12h, 72h cycles)
-5. Diagnostics and verification
+2. WRF `real.exe` initialization
+3. Conventional observation assimilation (GTS/PREPBUFR)
+4. Satellite radiance assimilation
+   - FengYun MWTS-2
+   - FengYun MWHS-2
+   - AMSU-A
+   - ATMS
+5. WRF forecast integration
+6. Diagnostics and verification
 
-## Scripts
-- `scripts/run_cycle.sh` - Main cycling script
-- `rad_diags.sh` - Radiance diagnostics (NCL)
-- `diag_obs.py` - Observation diagnostics (Python)
-- `Met.sh` - Model verification with MET
+## Cycling Strategy
 
-## Configuration
-Edit `config/paths.conf` to set your system paths.
+The system is organized into 6-hourly assimilation cycles:
+
+- 00 UTC
+- 06 UTC
+- 12 UTC
+- 18 UTC
+
+## Running the System
+
+Main driver:
+
+```bash
+./run_cycle.sh
