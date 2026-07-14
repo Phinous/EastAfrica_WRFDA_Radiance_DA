@@ -1,16 +1,8 @@
+#!/bin/bash
+
+source ./setup_env.sh
+
 #                               WPS FOR 18 BEGINS HERE
-
-
-
-
-
-
-
-
-
-
-
-
 
 #  Dates 
 

@@ -4,18 +4,6 @@ source ./setup_env.sh
 
 #                               WPS FOR 06 BEGINS HERE
 
-
-
-
-
-
-
-
-
-
-
-
-
 #  Dates 
 
 

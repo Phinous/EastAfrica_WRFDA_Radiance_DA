@@ -1,31 +1,8 @@
+#!/bin/bash
+
+source ./setup_env.sh
+
 #                               WPS FOR 12 BEGINS HERE
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 #  Dates 
 
