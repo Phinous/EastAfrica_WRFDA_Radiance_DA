@@ -1,0 +1,27 @@
+# WRF generated files
+wrfout*
+wrfrst*
+rsl.*
+*.log
+
+# WRFDA generated files
+*.diag
+*.stat
+
+# Temporary files
+*.tmp
+*.save
+*~
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Large data directories
+data/
+obs/
+input/
+output/
+
+# System files
+.DS_Store
