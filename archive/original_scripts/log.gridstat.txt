@@ -1,0 +1,1000 @@
+   42  pip install MetPy-1.1.0-py3-none-any.whl
+   43  ls -ltr
+   44  pip install MetPy-1.2.0.tar.gz
+   45  ls -ltr
+   46  python
+   47  python spread.py 
+   48  ls -ltr
+   49  nohup python spread.py &
+   50  jobs -l
+   51  exit
+   52  shix
+   53  cd /home/student/chen/scratch/shix/exp/beijing/plot/spread/
+   54  ls -ltr
+   55  source /data1/chen/zhengh/anaconda/python3.7/bin/activate
+   56  ls -ltr
+   57  python spread.py 
+   58  ls -ltr
+   59  phinous
+   60  cd FY/WRF/run/
+   61  tail -f rsl.error.0000 
+   62  exit
+   63  phinous
+   64  cd FY/FengYun_Satellites/
+   65  ../DAruns/run12.sh 
+   66  CLEAR
+   67  ../DAruns/run12.sh 
+   68  LS
+   69  ls
+   70  ../DAruns/run18.sh 
+   71  touch 1.sh
+   72  chmod 777 1.sh 
+   73  1.sh 
+   74  ls
+   75  ./1.sh 
+   76  ../DAruns/run00.sh 
+   77  phinous
+   78  cd FY/FengYun_Satellites/
+   79  tail -f rsl.out.0000 
+   80  which ncl
+   81  CLEAR
+   82  clear
+   83  tail -f rsl.out.0000 
+   84  phinous
+   85  cd FY/FengYun_Satellites/
+   86  cd ../WRF/run/
+   87  tail -f rsl.error.0000 
+   88  clear
+   89  tail -f rsl.error.0000 
+   90  shix
+   91  cd /home/student/chen/scratch/shix/exp/beijing/hybrid/dandian/run_rcv/2021081606/e004/
+   92  ll
+   93  cd /home/student/chen/scratch/shix/exp/beijing/plot/spread/
+   94  source /data1/chen/zhengh/anaconda/python3.7/bin/activate
+   95  ls
+   96  cp spread.py spread_q.py
+   97  ls -ltr
+   98  python spread_q.py
+   99  shix
+  100  cd /home/student/chen/scratch/shix/exp/beijing/plot/spread/
+  101  ls -ltr
+  102  source /data1/chen/zhengh/anaconda/python3.7/bin/activate
+  103  python
+  104  ls -ltr
+  105  python spread_q.py 
+  106  Traceback (most recent call last):
+  107    File "spread_q.py", line 115, in <module>
+  108    File "/data1/chen/zhengh/anaconda/python3.7/lib/python3.7/site-packages/wrf/util.py", line 3523, in get_cartopy
+  109      squeeze, cache)
+  110    File "/data1/chen/zhengh/anaconda/python3.7/lib/python3.7/site-packages/wrf/util.py", line 3385, in _get_proj_obj
+  111      method, squeeze, cache)
+  112    File "/data1/chen/zhengh/anaconda/python3.7/lib/python3.7/site-packages/wrf/util.py", line 3311, in _get_wrf_proj_geobnds
+  113      wrf_proj = var.attrs["projection"]
+  114  python spread.p
+  115  python spread.py
+  116  ls -ltr
+  117  python spread_q.py
+  118  ls -ltr
+  119  python spread_q.py
+  120  ls -ltr
+  121  python spread_q.py
+  122  phinous
+  123  cd FY/FengYun_Satellites/
+  124  chmod 777 ../DAruns/run00o.sh 
+  125  ../DAruns/run00o.sh 
+  126  ../DAruns/run06.sh 
+  127  phinous
+  128  cd FY/FengYun_Satellites/
+  129  clear
+  130  cd ../WRF/run/
+  131  cd ../../FengYun_Satellites/
+  132  ../DAruns/run06.sh 
+  133  PHINOUS
+  134  phinous
+  135  cd FY/WRF/run/
+  136  ls
+  137  taif rsl.error.0000 
+  138  tail rsl.error.0000 
+  139  tail -f rsl.error.0000 
+  140  pwd
+  141  cd ..
+  142  ls
+  143  cd ..
+  144  ls
+  145  pwd
+  146  ls
+  147  cd met-tutorial
+  148  ls
+  149  vi run_unipost 
+  150  pwd
+  151  ls
+  152  cd ..
+  153  cd met-tutorial-2/
+  154  ls
+  155  cd wrfprd
+  156  ls
+  157  cd ..
+  158  ls
+  159  cd ..
+  160  ls
+  161  pwd
+  162  cd met-tutorial-2/
+  163  ls
+  164  ln -sf /data1/chen/phinous/FY/WRF/062023110106/enswrfout_d01_2023-11-02_06:00:00 wrfprd/wrfout_d01_2023-11-02_06:00:00
+  165  cd wrfprd
+  166  ls
+  167  ll
+  168  cd ..
+  169  ls
+  170  chmod +x run_unipost 
+  171  ./run_unipost 
+  172  module av
+  173  module load UPP
+  174  ./run_unipost 
+  175  module av
+  176  module list
+  177  nano ../.phinous_env 
+  178  top
+  179  cd /data1/chen/phinous/FY/WRF/062023110106
+  180  ls
+  181  ncdump -h gtswrfout_d01_2023-11-01_06:00:00
+  182  ncdump -h gtswrfout_d01_2023-11-02_06:00:00
+  183  nano ../run/namelist.input 
+  184  cd ../../..
+  185  cd ERA5/
+  186  wgrib
+  187  wgrib e5_2023100100.grib 
+  188  wgrib e5_2023100100.grib -v
+  189  tail -f ../FY/WRF/run/rsl.error.0000 
+  190  phinous
+  191  cd FY/FengYun_Satellites/
+  192  tail -f rsl.out.0000 
+  193  phinous
+  194  cd FY/WRF/run/
+  195  ../../DAruns/run06.sh 
+  196  ../../DAruns/run12.sh 
+  197  tail -f rsl.error.0000 
+  198  phinous
+  199  ls
+  200  pwd
+  201  ls
+  202  cd met-tutorial-2
+  203  ls
+  204  vi run_unipost 
+  205  pwd
+  206  cd ..
+  207  cd met-tutorial-2/
+  208  module av
+  209  module UPP
+  210  module load UPP 
+  211  ./run_unipost 
+  212  module av
+  213  module load gsl
+  214  module load intel
+  215  ./run_unipost 
+  216  /data/public/app/UPPV4.1/exec/unipost.exe
+  217  module load netcdf4 
+  218  /data/public/app/UPPV4.1/exec/unipost.exe
+  219  ./run_unipost 
+  220  cd postprd/
+  221  ls
+  222  ll
+  223  cd ..
+  224  ls
+  225  module av
+  226  cd wrfprd
+  227  ls
+  228  ncdump
+  229  ncdump -h wrfout_d01_2023-11-02_06\:00\:00 
+  230  cd ..
+  231  ls
+  232  module av
+  233  module load MET
+  234  module load pnetcdf 
+  235  ./run_unipost 
+  236  ln -sf ../wrfout_d01_2021-08-15_06 wrfprd/
+  237  ./run_unipost 
+  238  ln -sf ../wrfout_d01_2021-08-15_06 wrfprd/wrfout_d01_2021-08-15_06:00:00
+  239  ./run_unipost 
+  240  cd wrfprd
+  241  ls
+  242  cd ..
+  243  ln -sf ../wrfout_d01_2021-08-15_06 wrfprd/wrfout_d01_2021-08-15_06:00:00
+  244  cd ..
+  245  ls
+  246  cd -
+  247  ln -sf ../wrfout_d01_2021-08-15_06 wrfprd/wrfout_d01_2021-08-15_06:00:00
+  248  cd wrfprd
+  249  ls
+  250  ll
+  251  cd ..
+  252  rm wrfprd/*
+  253  ln -sf ../wrfout_d01_2021-08-15_06 wrfprd/wrfout_d01_2021-08-15_06:00:00
+  254  cd wrfprd
+  255  ls
+  256  cd ..
+  257  rm wrfprd/*
+  258  mv ../wrfout_d01_2021-08-15_06 wrfprd/
+  259  cd wrfprd
+  260  ls
+  261  mv wrfout_d01_2021-08-15_06 wrfout_d01_2021-08-15_06:00:00
+  262  ls
+  263  cd ..
+  264  ./run_unipost 
+  265  cd postprd/
+  266  ls
+  267  ll
+  268  cd ..
+  269  ./run_unipost 
+  270  cd postprd/
+  271  cd ..
+  272  ln -sf ../FY/WRF/062023110106/gtswrfout_d02_2023-11-02_06:00:00 wrfprd/wrfout_d02_2023-11-02_06:00:00
+  273  cd wrfprd
+  274  ls
+  275  cd ..
+  276  ln -sf  ../FY/WRF/062023110106/gtswrfout_d02_2023-11-01_06:00:00 wrfprd/wrfout_d02_2023-11-01_06:00:00
+  277  cd wrfprd
+  278  ls
+  279  cd ..
+  280  ln -sf  ../FY/WRF/062023110106/gtswrfout_d02_2023-11-01_06:00:00 wrfprd/
+  281  cd wrfprd
+  282  l
+  283  ls
+  284  cd ..
+  285  cp  ../FY/WRF/062023110106/gtswrfout_d02_2023-11-01_06:00:00 wrfprd/wrfout_d02_2023-11-01_06:00:00
+  286  cp  /data1/chen/phinous/FY/WRF/062023110106/gtswrfout_d02_2023-11-01_06:00:00 wrfprd/wrfout_d02_2023-11-01_06:00:00
+  287  ln -sf   /data1/chen/phinous/FY/WRF/062023110106/gtswrfout_d02_2023-11-01_06:00:00 wrfprd/wrfout_d02_2023-11-01_06:00:00
+  288  cd wrfprd
+  289  ls
+  290  cd ..
+  291  ./run_unipost 
+  292  ls wrfprd
+  293  rm wrfout_d02_2023-11-02_06*
+  294  rm wrfprd/wrfout_d02_2023-11-02_06*
+  295  ln -sf   /data1/chen/phinous/FY/WRF/062023110106/gtswrfout_d02_2023-11-01_06:00:00 wrfprd/wrfout_d02_2023-11-01_06:00:00
+  296  ./run_unipost 
+  297  ls wrfprd
+  298  ./run_unipost 
+  299  ncdump -h /data1/chen/phinous/model/old_results/wrfout_d01_norm_2023-11-02
+  300  lear
+  301  cd postprd/
+  302  ls
+  303  ll
+  304  cd ..
+  305  grid_stat postprd/WRFPRS_d02.00 /data1/chen/phinous/ERA5/e5_2023110106.grib GridStatConfig_ERA5 
+  306  grid_stat postprd/WRFPRS_d02.00 /data1/chen/phinous/ERA5/e5_2023110106.grib ./GridStatConfig_ERA5 
+  307  grid_stat 
+  308  module av
+  309  module load hdf5
+  310  grid_stat 
+  311  phin
+  312  phinous 
+  313  grid_stat 
+  314  module av
+  315  module unload MET 
+  316  grid_stat 
+  317  module load MET 
+  318  grid_stat 
+  319  cd FY/
+  320  ls
+  321  ls ../
+  322  nano ../bashrc.sh 
+  323  fy
+  324  nano ../bashrc.sh 
+  325  grid
+  326  grid_stat 
+  327  cd /data/chen/cym/downloads/met-10.0.0/share/met/
+  328  cd /data/chen/cym/downloads/met-10.0.0/share
+  329  cd /data/chen/cym/downloads/met-10.0.0
+  330  ls
+  331  cd /data/chen/cym/downloads/
+  332  ls
+  333  cd /data/chen/cym
+  334  cd /data/public/app/
+  335  ls
+  336  cd met-10.0.0/
+  337  ls
+  338  cd bin/
+  339  ls
+  340  ./grid_stat 
+  341  cd /data1/chen/phinous/
+  342  history >> log.txt
+  343  ls
+  344  vi log.txt 
+  345  cd met-tutorial-2/
+  346  point_stat postprd/WRFPRS_d02.00 GTS PointStatConfig_GTS
+  347  pb2nc prepburf_dir out.nc  PB2NCConfig_GTS
+  348  history >> log.txt
+  349  ls
+  350  tail -f ../FY/FengYun_Satellites/
+  351  tail -f ../FY/FengYun_Satellites/rsl.out.0000 
+  352  shix
+  353  cd /home/student/chen/scratch/shix/exp/beijing/ctrl_ref_prd/2021081613/ctrl/
+  354  ll
+  355  rm PolRadar_omb_oma*
+  356  ls
+  357  vi namelist.input 
+  358  nohup mpirun -np 40 ./da_wrfvar.exe &
+  359  jobs -l
+  360  ls -lre
+  361  ls -ltr
+  362  cd ../ref
+  363  ls
+  364  ln -sf /home/student/chen/scratch/shix/exp/beijing/be/be.dat_d02_info be.dat
+  365  ln -sf /home/student/chen/scratc                                 h/shix/model/WRFDA_V421_pol_reg_get_innov/run/LANDUSE.TBL .
+  366  ln -sf /home/student/chen/scratch/shix/exp/beijing/data/POL/20210816130000/ob.polradar .
+  367  ln -sf /home/student/chen/scratch/shix/exp/beijing/gts_rv_rf/run/radar_var_d02/2021081613/20210816130000/wrfvar_output fg
+  368  ln -sf /home/student/chen/scratch/shix/model/WRFDA_V421_pol_reg_get_innov/var/build/da_wrfvar.exe .
+  369  ll
+  370  rm scratc 
+  371  rm LANDUSE.TBL 
+  372  ln -sf /home/student/chen/scratch/shix/model/WRFDA_V421_pol_reg_get_innov/run/LANDUSE.TBL .
+  373  ll
+  374  cp ../ctrl/namelist.input .
+  375  ll
+  376  cd ../ctrl/
+  377  ls -ltr
+  378  jobs -l
+  379  cd ../ref/
+  380  nohup mpirun -np 40 ./da_wrfvar.exe &
+  381  jobs -l
+  382  shix
+  383  cd exp/beijing/
+  384  pwd
+  385  phinous
+  386  clear
+  387  cd FY/FengYun_Satellites/
+  388  ls
+  389  tail -f rsl.out.0000 
+  390  cd ../
+  391  ls
+  392  bash Miniconda3-latest-Linux-x86_64.sh
+  393  conda create -n ncl -c conda-forge nc
+  394  phinous
+  395  clear
+  396  cd FY/FengYun_Satellites/
+  397  ls
+  398  tail -f rsl.out.0000 
+  399  cd ../
+  400  ls
+  401  bash Miniconda3-latest-Linux-x86_64.sh
+  402  conda create -n ncl -c conda-forge nc
+  403  phinous
+  404  clear
+  405  cd FY/FengYun_Satellites/
+  406  ls
+  407  tail -f rsl.out.0000 
+  408  cd ../
+  409  ls
+  410  bash Miniconda3-latest-Linux-x86_64.sh
+  411  conda create -n ncl -c conda-forge nc
+  412  phinous
+  413  clear
+  414  cd FY/FengYun_Satellites/
+  415  ls
+  416  tail -f rsl.out.0000 
+  417  cd ../
+  418  ls
+  419  bash Miniconda3-latest-Linux-x86_64.sh
+  420  conda create -n ncl -c conda-forge nc
+  421  phinous
+  422  clear
+  423  cd FY/FengYun_Satellites/
+  424  ls
+  425  tail -f rsl.out.0000 
+  426  cd ../
+  427  ls
+  428  bash Miniconda3-latest-Linux-x86_64.sh
+  429  conda create -n ncl -c conda-forge nc
+  430  phinous
+  431  clear
+  432  cd FY/FengYun_Satellites/
+  433  ls
+  434  tail -f rsl.out.0000 
+  435  cd ../
+  436  ls
+  437  bash Miniconda3-latest-Linux-x86_64.sh
+  438  conda create -n ncl -c conda-forge nc
+  439  phinous
+  440  clear
+  441  cd FY/FengYun_Satellites/
+  442  ls
+  443  tail -f rsl.out.0000 
+  444  cd ../
+  445  ls
+  446  bash Miniconda3-latest-Linux-x86_64.sh
+  447  conda create -n ncl -c conda-forge nc
+  448  phinous
+  449  clear
+  450  cd FY/FengYun_Satellites/
+  451  ls
+  452  tail -f rsl.out.0000 
+  453  cd ../
+  454  ls
+  455  bash Miniconda3-latest-Linux-x86_64.sh
+  456  conda create -n ncl -c conda-forge nc
+  457  phinous
+  458  clear
+  459  cd FY/FengYun_Satellites/
+  460  ls
+  461  tail -f rsl.out.0000 
+  462  cd ../
+  463  ls
+  464  bash Miniconda3-latest-Linux-x86_64.sh
+  465  conda create -n ncl -c conda-forge nc
+  466  phinous
+  467  clear
+  468  cd FY/FengYun_Satellites/
+  469  ls
+  470  tail -f rsl.out.0000 
+  471  cd ../
+  472  ls
+  473  bash Miniconda3-latest-Linux-x86_64.sh
+  474  conda create -n ncl -c conda-forge nc
+  475  phinous
+  476  clear
+  477  cd FY/FengYun_Satellites/
+  478  ls
+  479  tail -f rsl.out.0000 
+  480  cd ../
+  481  ls
+  482  bash Miniconda3-latest-Linux-x86_64.sh
+  483  conda create -n ncl -c conda-forge nc
+  484  phinous
+  485  clear
+  486  cd FY/WRF/run/
+  487  tail -f rsl.error.0000 
+  488  phinous
+  489  clear
+  490  cd FY/FengYun_Satellites/
+  491  ls
+  492  tail -f rsl.out.0000 
+  493  cd ../
+  494  ls
+  495  bash Miniconda3-latest-Linux-x86_64.sh
+  496  conda create -n ncl -c conda-forge nc
+  497  conda activate ncl  
+  498  conda create -n ncl -c conda-forge nc
+  499  conda activate
+  500  conda create -n ncl -c conda-forge ncl
+  501  ls
+  502  shix
+  503  cd /home/student/chen/scratch/shix/exp/beijing/ctrl_ref_prd/2021081613/ref/
+  504  ls -lre
+  505  ls -ltr
+  506  vi rsl.out.0011
+  507  vi rsl.out.0000
+  508  ls -ltr
+  509  cd /home/student/chen/scratch/shix/exp/beijing/plot/acc_rain/
+  510  source /data1/chen/zhengh/anaconda/python3.7/bin/activate
+  511  ls -ltr
+  512  python acc6_wrfout.py
+  513  cd /home/student/chen/scratch/shix/exp/beijing/ctrl_ref_prd/2021081613/ref/
+  514  ls -ltr
+  515  vi rsl.out.0000
+  516  ps -aux | grep 239666
+  517  kill -9 239666
+  518  ps -aux | grep 239666
+  519  rm FG_INFO_dbz_zdr_kdp
+  520  ls
+  521  nohup mpirun -np 40 ./da_wrfvar.exe &
+  522  jobs -l
+  523  ls -ltr
+  524  cd /home/student/chen/scratch/shix/exp/beijing/plot/acc_rain/
+  525  ls -ltr
+  526  python acc6_wrfout.py
+  527  jobs -l
+  528  python acc6_wrfout.py
+  529  shix
+  530  shix
+  531  ls
+  532  cd exp/beijing/
+  533  ls
+  534  cd ctrl_ref_prd/
+  535  ls
+  536  cd 2021081613/
+  537  cd ref/
+  538  ls -ltr
+  539  vi rsl.out.0000
+  540  differ
+  541  diff
+  542  diff FG_INFO_dbz_zdr_kdp ../ctrl/FG_INFO_dbz_zdr_kdp
+  543  ll
+  544  jobs -l
+  545  cd /home/student/chen/scratch/shix/exp/beijing/ctrl_ref_prd/2021081613/
+  546  ls -ltr
+  547  python oma_omb_polradar.py 
+  548  python 
+  549  source /data1/chen/zhengh/anaconda/python3.7/bin/activate
+  550  python oma_omb_polradar.py 
+  551  python
+  552  python oma_omb_polradar.py 
+  553  cd /home/student/chen/scratch/shix/exp/beijing/plot/HCA/
+  554  ls -ltr
+  555  python hca_bg_ana.py
+  556  shix
+  557  source /data1/chen/zhengh/anaconda/python3.7/bin/activate
+  558  cd /home/student/chen/scratch/shix/exp/beijing/plot/acc_rain/
+  559  ls -ltr
+  560  python acc6_wrfout.py
+  561  cd /home/student/chen/scratch/shix/exp/beijing/plot/HCA/
+  562  ls -ltr
+  563  python hca_bg_ana.py
+  564  cd /home/student/chen/scratch/shix/exp/beijing/ctrl_ref_prd/2021081613/
+  565  ls -ltr
+  566  source /data1/chen/zhengh/anaconda/python3.7/bin/activate
+  567  ls -ltr
+  568  python oma_omb_polradar.py 
+  569  ls
+  570  shix
+  571  ls
+  572  cd exp/beijing/
+  573  ls
+  574  cd ctrl_ref_prd/
+  575  ls
+  576  shix
+  577  cd /home/student/chen/scratch/shix/exp/beijing/ctrl_ref_prd/2021081613/ctrl/
+  578  ls -tr
+  579  ls -ltr
+  580  vi FG_INFO_dbz_zdr_kdp 
+  581  ls
+  582  cd ..
+  583  ls
+  584  source /data1/chen/zhengh/anaconda/python3.7/bin/activate
+  585  python oma_omb_polradar.py 
+  586  cd ctrl/
+  587  vi FG_INFO_dbz_zdr_kdp 
+  588  cd ..
+  589  ls
+  590  ls -ltr
+  591  cd ctrl/
+  592  ls -ltr
+  593  nohup mpirun -np 40 ./da_wrfvar.exe &
+  594  ls -ltr
+  595  vi rsl.out.0007
+  596  ls -ltr
+  597  rm FG_INFO_dbz_zdr_kdp 
+  598  ls -ltr
+  599  jobs -l
+  600  ls -ltr
+  601  vi rsl.out.0000
+  602  ls -ltr
+  603  vi FG_INFO_dbz_zdr_kdp 
+  604  shix
+  605  ls
+  606  cd model/
+  607  ls
+  608  mv WRFDA_V421_pol_reg WRFDA_V421_pol_reg_backup
+  609  ls
+  610  tar -xzf WRFDA_V421_pol_reg.tar.gz
+  611  ls
+  612  cd WRFDA_V421_pol_reg
+  613  ./clean -a
+  614  ./configure wrfda
+  615  ./compile all_wrfvar >& compile.log
+  616  shix
+  617  cd exp/beijing/ctrl_ref_prd/
+  618  cd
+  619  shix
+  620  cd exp/beijing/ctrl_ref_prd/2021081613/
+  621  ls
+  622  cd ctrl/
+  623  ls -ltr
+  624  rm FG_INFO_dbz_zdr_kdp 
+  625  rm rsl*
+  626  ls -ltr
+  627  rm nohup.out 
+  628  nohup mpirun -np 40 ./da_wrfvar.exe &
+  629  ls -ltr
+  630  jobs -l
+  631  ls -ltr
+  632  jobs -l
+  633  ls -ltr
+  634  vi rsl.error.0000
+  635  ls -ltr
+  636  vi FG_INFO_dbz_zdr_kdp 
+  637  jobs -l
+  638  kill -9 287556
+  639  cd /home/student/chen/scratch/shix/exp/beijing/plot/hydro_plane/
+  640  vi hydro_plane.py 
+  641  shix
+  642  cd model/
+  643  ls
+  644  cd WRFDA_V421_pol_reg
+  645  cd var/build/
+  646  ls *.exe
+  647  cd ../..
+  648  ls -ltr
+  649  vi compile.log 
+  650  cd external/
+  651  shix
+  652  cd exp/beijing/ctrl_ref_prd/
+  653  sl
+  654  ls
+  655  cd 
+  656  shix
+  657  cd exp/beijing/ctrl_ref_prd/2021081613/
+  658  ls
+  659  shix
+  660  cd model/
+  661  ls
+  662  rm -r WRFDA_V421_pol_reg_get_innov
+  663  ls -ltr
+  664  mv WRFDA_V421_pol_reg WRFDA_V421_pol_reg_get_innov
+  665  mv WRFDA_V421_pol_reg_backup WRFDA_V421_pol_reg
+  666  phinous
+  667  cd FY/WRF/run/
+  668  tail -f rsl.error.0000 
+  669  phinous
+  670  cd FY/FengYun_Satellites/
+  671  clear
+  672  tail -f rsl.out.0000 
+  673  phinous
+  674  cd FY/FengYun_Satellites/
+  675  ../DAruns/run18.sh 
+  676  phinous
+  677  cd FY/FengYun_Satellites/
+  678  tail -f rsl.out.0000 
+  679  phinous
+  680  cd FY/FengYun_Satellites/
+  681  tail -f rsl.out.0000 
+  682  phinous
+  683  cd FY/FengYun_Satellites/
+  684  tail -f rsl.out.0000 
+  685  shix
+  686  qstat
+  687  bhosts
+  688  ls
+  689  cd exp/beijing/
+  690  ls
+  691  cd /home/student/chen/scratch/shix/exp/beijing/plot/hydro_plane/
+  692  ls
+  693  cp ../q/lambert_tciks_x_y.py .
+  694  ls
+  695  source /data1/chen/zhengh/anaconda/python3.7/bin/activate
+  696  ls -ltr
+  697  python hydro_plane.py 
+  698  cd /home/student/chen/scratch/shix/exp/beijing/gts_rv/run/radar_var_d01/2021081609/
+  699  ls -ltr
+  700  cd 2`
+  701  cd 20210816090000/
+  702  ls -ltr
+  703  vi namelist.input 
+  704  cd /home/student/chen/scratch/shix/exp/beijing/gts_rv/run/
+  705  ls
+  706  cd radar_var_d02
+  707  ls -ltr
+  708  cd 2021081609
+  709  ls -ltr
+  710  cd 20210816090000/
+  711  ls -ltr
+  712  cd /home/student/chen/scratch/shix/exp/beijing/gts_rv/run/radar_var_d01/2021081610/20210816100000/
+  713  ls -ltr
+  714  vi namelist.input 
+  715  phinous
+  716  cd FY/FengYun_Satellites/
+  717  tail -f rsl.out.0000 
+  718  phinous
+  719  cd FY/WRF/run/
+  720  tail -f rsl.error.0000 
+  721  phinous
+  722  cd FY/WRF/run/
+  723  tail -f rsl.error.0000 
+  724  cd ..
+  725  cd ../
+  726  ls
+  727  cd data1
+  728  ls
+  729  cd home/
+  730  ls
+  731  cd chen/
+  732  ls
+  733  cd /
+  734  ls
+  735  cd data1/
+  736  ls
+  737  cd chen/
+  738  ls
+  739  mkdir kongy
+  740  cd kongy/
+  741  ls
+  742  pwd
+  743  touch install_met.sh
+  744  chmod +x install_met.sh 
+  745  ./install_met.sh 
+  746  pwd
+  747  ./install_met.sh 
+  748  chmod +x install-met.sh 
+  749  ./install-met.sh 
+  750  ls
+  751  cd download/
+  752  ls
+  753  cd ..
+  754  ./install-met.sh 
+  755  ;s
+  756  ls
+  757  ./install-met.sh 
+  758  ls
+  759  rm include/
+  760  rm -rf include/
+  761  rm -rf share/
+  762  rm -rf lib
+  763  ls
+  764  cd download/
+  765  ls
+  766  rm -rf libpng-1.2.50
+  767  rm -rf zlib-1.2.7
+  768  ls
+  769  cd ..
+  770  ./install-met.sh 
+  771  mpi
+  772  mpich
+  773  module av
+  774  which mpirun
+  775  cd /data/public/Software/mpich/gnu/3.3.2/bin/
+  776  ls
+  777  cd -
+  778  ./install-met.sh 
+  779  ls
+  780  cd download/
+  781  ls
+  782  unzip NCEPlibs-master.zip 
+  783  ls
+  784  mv NCEPlibs-master NCEPlibs
+  785  cd ..
+  786  ./install-met.sh 
+  787  cd download/
+  788  tar -zvxf UPPV4.1.tar.gz 
+  789  cd ..
+  790  ./install-met.sh 
+  791  7
+  792  cp ~/.bashrc ./kOngy_env
+  793  ls
+  794  mv kOngy_env kongy_env
+  795  source kongy_env 
+  796  grid_stat 
+  797  pb2nc 
+  798  which netcdf
+  799  which ncdump
+  800  phinous
+  801  cd FY/WRF/run/
+  802  tail -f rsl.error.0000 
+  803  phinous
+  804  cd FY/FengYun_Satellites/
+  805  tail -f ../WRF/run/rsl.error.0000 
+  806  rsync -zaP /data1/chen/phinous/FY/WRF/002023110300/* phnwp@10.13.39.184 2001:/home/phnwp/work/FY/
+  807  tail -f ../WRF/run/rsl.error.0000 
+  808  phinous
+  809  cd FY/FengYun_Satellites/
+  810  ../DAruns/run00o.sh 
+  811  ../DAruns/run00.sh 
+  812  ../DAruns/run06.sh 
+  813  ../DAruns/run12.sh
+  814  phinous
+  815  cd FY/FengYun_Satellites/
+  816  ls
+  817  cd ../WRF/
+  818  tail -f run/rsl.error.0000 
+  819  phinous
+  820  cd FY/WRF/run/
+  821  tail -f rsl.error.0000 
+  822   phinous
+  823  cd FY/WRF/run/
+  824  CLEAR
+  825  clear
+  826  cd ../../DAruns/
+  827  ls
+  828  ./simulations.sh 
+  829  ls
+  830  shx
+  831  shix
+  832  cd /home/student/chen/scratch/shix/exp/beijing/plot/hydro_plane/
+  833  source /data1/chen/zhengh/anaconda/python3.7/bin/activate
+  834  ls -ltr
+  835  python hydro_plane.py 
+  836  ls
+  837  python hydro_plane.py 
+  838  vi "/home/student/chen/scratch/shix/exp/beijing/data/RADAR_D02/20210816090000/ob.radar"
+  839  vi "/home/student/chen/scratch/shix/exp/beijing/data/RADAR_D01/20210816090000/ob.radar"
+  840  cd /home/student/chen/scratch/shix/exp/beijing/gts_rv/run/radar_var_d02/2021081609/20210816090000/
+  841  ls -ltr
+  842  vi rsl.out.0000
+  843  ls
+  844  vi radar_omb_oma_01
+  845  shix
+  846  cd model/
+  847  ls
+  848  cd WRFDA_V421_pol_reg
+  849  ls
+  850  cd var/da/
+  851  ls
+  852  cd da_radar
+  853  ls
+  854  vi da_write_oa_radar_ascii.inc 
+  855  shix
+  856  ls
+  857  cd exp/beijing/
+  858  ls
+  859  cd gts_rv_rf_x_1
+  860  ls
+  861  cd run/
+  862  ls
+  863  cd radar_var_d02
+  864  ls
+  865  cd 2021081612
+  866  ls
+  867  cd 20210816120000/
+  868  ls
+  869  vi radar_omb_oma_01
+  870  cd /home/student/chen/scratch/shix/exp/beijing/scripts/gts_rv/
+  871  ls -ltr
+  872  vi wrapper.ksh 
+  873  nohup ./wrapper.ksh &
+  874  jobs -l
+  875  ps -aux
+  876  ps -aux | grep 159729
+  877  jobs -l
+  878  cd /home/student/chen/scratch/shix/exp/beijing/plot/hydro_plane/
+  879  ls -ltr
+  880  python hydro_plane.py 
+  881  python
+  882  source /data1/chen/zhengh/anaconda/python3.7/bin/activate
+  883  python hydro_plane.py 
+  884  jobs -l
+  885  cd /home/student/chen/scratch/shix/exp/beijing/gts_rv1/run/wps_cyc/2021081600/
+  886  ls -ltr
+  887  cd /home/student/chen/scratch/shix/exp/beijing/scripts/
+  888  ls -ltr
+  889  cp -r gts_rv gts_rv2
+  890  python
+  891  conda deactivate
+  892  python
+  893  ls -ltr
+  894  cd gts_rv2
+  895  ls -ltr
+  896  vi wrapper.ksh
+  897  nohup ./wrapper.ksh &
+  898  cd /home/student/chen/scratch/shix/exp/beijing/plot/hydro_plane/
+  899  ls -ltr
+  900  source /data1/chen/zhengh/anaconda/python3.7/bin/activate
+  901  python
+  902  ls -ltr
+  903  python hydro_plane.py 
+  904  exit
+  905  jobs -l
+  906  exit
+  907  shix
+  908  ls
+  909  cd exp/beijing/plot/
+  910  ls
+  911  cd hydro_plane/
+  912  ls -ltr
+  913  source /data1/chen/zhengh/anaconda/python3.7/bin/activate
+  914  vi hydro_plane.py 
+  915  python
+  916  python hydro_plane.py 
+  917  shix
+  918  cd /home/student/chen/scratch/shix/exp/beijing/scripts/gts_rv2/
+  919  ls -ltr
+  920  cd /home/student/chen/scratch/shix/exp/beijing/
+  921  ls -ltr
+  922  ps -aux | grep 162148
+  923  ps -aux | grep 159729
+  924  kill -9 162148
+  925  cd /home/student/chen/scratch/shix/exp/beijing/scripts/gts_rv2/
+  926  ls -ltr
+  927  vi wrapper.ksh 
+  928  cd /home/student/chen/scratch/shix/exp/beijing/
+  929  ls -ltr
+  930  rm -r gts_rv2
+  931  ls
+  932  cd scripts/
+  933  ls
+  934  cd gts_rv2
+  935  ls -ltr
+  936  nohup ./wrapper.ksh &
+  937  cd /home/student/chen/scratch/shix/exp/beijing/plot/hydro_plane/
+  938  ls
+  939  source /data1/chen/zhengh/anaconda/python3.7/bin/activate
+  940  ls -ltr
+  941  python hydro_plane.py 
+  942  jobs -l
+  943  shix
+  944  cd exp/beijing/
+  945  ls
+  946  cd gts_rv
+  947  ls
+  948  cd run/
+  949  ls
+  950  cd radar_var_d02
+  951  ls
+  952  cd 2021081609
+  953  ls
+  954  cd 20210816090000/
+  955  ls
+  956  vi radar_omb_oma_01
+  957  cd ../../..
+  958  ls
+  959  cd radar_var_d01
+  960  ls
+  961  cd 2021081609
+  962  cd 20210816090000/
+  963  ls 
+  964  vi radar_omb_oma_01
+  965  vi namelist.input 
+  966  vi radar_omb_oma_01
+  967  cd /home/student/chen/scratch/shix/exp/beijing
+  968  ls
+  969  cd gts_rv_rf
+  970  ls
+  971  cd run/
+  972  ls
+  973  cd radar_var_d01
+  974  ls
+  975  cd 2021081609
+  976  ls
+  977  cd 20210816090000/
+  978  ls
+  979  vi radar_omb_oma_01
+  980  vi namelist.input 
+  981  vi radar_omb_oma_01
+  982  python
+  983  source /data1/chen/zhengh/anaconda/python3.7/bin/activate
+  984  python
+  985  phinous
+  986  cd FY/WRF/run/
+  987  tail -f rsl.error.0000 
+  988  top
+  989  tail -f rsl.error.0000 
+  990  top
+  991  tail -f rsl.error.0000 
+  992  phinous
+  993  cd FY/DAruns/
+  994  ls
+  995  ./simulations.sh > /dev/null 2>&1 &
+  996  simulations.sh > /dev/null 2>&1 &
+  997  jobs -l
+  998  kill -9 158135
+  999  ./simulations.sh 
+ 1000  phinous
+ 1001  cd FY/FengYun_Satellites/
+ 1002  ls
+ 1003  tail -f rsl.out.0000 
+ 1004  tail -f ../WRF/run/rsl.error.0000
+ 1005  tail -f rsl.out.00000
+ 1006  tail -f rsl.out.0000
+ 1007  tail -f ../WRF/run/rsl.error.0000
+ 1008  top
+ 1009  tail -f ../WRF/run/rsl.error.0000
+ 1010  top
+ 1011  cd ..
+ 1012  ls
+ 1013  cd ..
+ 1014  ls
+ 1015  cd kongy/
+ 1016  pwd
+ 1017  ls
+ 1018  source kongy_env 
+ 1019  grid_stat 
+ 1020  cd ..
+ 1021  ls
+ 1022  cd phinous/
+ 1023  ls
+ 1024  cd met-tutorial-2/
+ 1025  ls
+ 1026  ll -lhrt postprd/WRFPRS*
+ 1027  ll -lhrt postprd/WRFPRS*
+ 1028  wgrib postprd/WRFPRS_d01.06 
+ 1029  wgrib2 postprd/WRFPRS_d01.00 
+ 1030  wgrib2 postprd/WRFPRS_d02.00 
+ 1031  grid_stat postprd/WRFPRS_d02.00 ../ERA5/e5_2023110106.grib ./GridStatConfig_ERA5 
+ 1032  vi GridStatConfig_ERA5 
+ 1033  grid_stat postprd/WRFPRS_d02.00 ../ERA5/e5_2023110106.grib ./GridStatConfig_ERA5 
+ 1034  ls
+ 1035  vi grid_stat_000000L_20231101_060000V_cnt.txt
+ 1036  gedit grid_stat_000000L_20231101_060000V_cnt.txt
+ 1037  vi GridStatConfig_ERA5 
+ 1038  ls
+ 1039  cd ..
+ 1040  ls
+ 1041  history >> log.gridstat.txt

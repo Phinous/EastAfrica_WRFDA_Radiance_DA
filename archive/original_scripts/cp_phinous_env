@@ -1,0 +1,141 @@
+#! /bin/bash
+# .bashrc
+
+
+export PATH="/data/lsf/9.1/linux2.6-glibc2.3-x86_64/etc:/data/lsf/9.1/linux2.6-glibc2.3-x86_64/bin:/usr/local/bin:/usr/bin:/usr/local/sbin:/usr/sbin:$HOME/.local/bin:$HOME/bin"
+
+export CC=gcc
+export CXX=g++
+export FC=gfortran
+export F90=gfortran
+export F77=gfortran
+export env_path=/data1/chen/phinous
+TMOUT=600000
+export TMOUT
+### WRF 
+export WRF_DIR=${env_path}/model/WRF
+export Software=/data/public/Software
+###WRFDA
+export WRFDA_DIR=${env_path}/FY/WRFDA
+#export WRFDA_DIR=${env_path}/FY/WRFDA
+# export HDF5=${env_path}/app/hdf
+export HDF5=/data1/chen/phinous/FY/model
+#export RTTOV=${env_path}/model/rttov121
+# export RTTOV=${env_path}/FY/rttov121
+export RTTOV=${env_path}/FY/model/src/rttov121
+###WRF_Chem
+#export WRF_EM_CORE=1
+#export WRF_NMM_CORE=0
+#export WRF_CHEM=1
+### NCL
+export NCARG_ROOT=$Software/ncl/6.5.0
+export PATH=$NCARG_ROOT/bin:$PATH
+###Netcdf
+# export NETCDF=${env_path}/app/netcdf-4.5.3
+export NETCDF=/data1/chen/phinous/FY/model
+export NETCDF_LIB=$NETCDF/lib
+export NETCDF_INC=$NETCDF/include
+export MANPATH=$NETCDF/share/man
+export PATH=$NETCDF/bin:$PATH
+
+
+##M#pich
+#rt LD
+export MPICH=$Software/mpich/gnu/3.3.2
+export PATH=$MPICH/bin:$PATH
+###Grib2
+export GRIB2=$Software/grib2/gnu
+export JASPERLIB=$GRIB2/lib
+export JASPERINC=$GRIB2/include
+export LDFLAGS=-L$GRIB2/lib
+export CPPFLAGS=-I$GRIB2/include
+export LD_LIBRARY_PATH=$GRIB2/lib:$LD_LIBRARY_PATH
+export LD_LIBRARY_PATH=$NETCDF/lib:$LD_LIBRARY_PATH
+export LD_LIBRARY_PATH=${HDF5}/lib:$LD_LIBRARY_PATH
+
+# met
+module load MET
+module load UPP 
+#module load netcdf4
+module load gsl
+module load intel
+export LD_LIBRARY_PATH=$PREFIX/lib:$LD_LIBRARY_PATH
+export CPPFLAGS=-I$PREFIX/include
+export LDFLAGS=-L$PREFIX/lib
+export JASPERINC=$PREFIX/include
+export JASPERLIB=$PREFIX/lib
+export MET_HDF5=$PREFIX
+export MET_NETCDF=$PREFIX
+export MET_BUFRINC=$WORKPATH/bufrlib
+export MET_BUFRLIB=$WORKPATH/bufrlib
+export MET_GSL=$PREFIX
+export MET_GRIB2CINC=$PREFIX/include
+export MET_GRIB2CLIB=$PREFIX/lib
+export GRIB2CLIB_NAME=-lg2c_v1.6.3
+export LIBS="-lz -lpng"
+
+# >>> conda initialize >>>
+# !! Contents within this block are managed by 'conda init' !!
+__conda_setup="$('/data1/chen/phinous/anaconda/python3.7/bin/conda' 'shell.bash' 'hook' 2> /dev/null)"
+if [ $? -eq 0 ]; then
+    eval "$__conda_setup"
+else
+    if [ -f "/data1/chen/phinous/anaconda/python3.7/etc/profile.d/conda.sh" ]; then
+        . "/data1/chen/phinous/anaconda/python3.7/etc/profile.d/conda.sh"
+    else
+        export PATH="/data1/chen/phinous/anaconda/python3.7/bin:$PATH"
+    fi
+fi
+unset __conda_setup
+# <<< conda initialize <<<
+
+
+# Edited by Zheng Hong
+# PS1="\[\033[1;36m\]\u\[\033[1;32m\][\w]\[\033[1;33m\]->\[\033[0m\]"
+# export PS1='\[[\e[1;31m\]\u\[\e[1;32m\]@\[\e[1;31m\]\t\[\e[0m\]]-[\[\e[1;33m\]\w\[\e[0m\]]->>\[\e[1;32m\]'
+get_ps1()
+{
+Date=$(date +%F)
+Time=$(date -R | cut -c 18-25 |sed 's/,//')
+
+dn=$(ls -l | grep ^d | wc -l);fn=$(expr $(ls | wc -l) - ${dn})
+
+PS1="\342\224\214[\[\e[1;32m\]${Date}   ${space}${Time}\[\e[00m\]]\n\
+\342\224\234[\[\e[1;34m\]${dn}\[\e[00m\]+${fn}][\[\e[1;34m\]\w\[\e[00m\]]\n\
+\342\224\224[${debian_chroot:+($debian_chroot)}\[\e[1;33m\]\u@\h \[\e[00m\]]\[\e[5;35m\]->>\[\e[0;37m\] "
+}
+PROMPT_COMMAND=get_ps1
+
+echo "PATH:!!!!!!!!"  
+echo $PATH
+echo "LD_LIBRARY_PATH:!!!!!!!!"  
+echo $LD_LIBRARY_PATH
+
+export trash_path=/data1/chen/phinous/.trash
+mkdir -p $trash_path
+alias rm=trash
+alias r=trash
+alias rl='ls ${trash_path}'
+alias ur=undelfile
+undelfile()
+{
+mv -i ${trash_path}/$@ ./
+}
+trash()
+{
+mv $@ ${trash_path}
+}
+cleartrash()
+{
+read -p "clear sure?[n]" confirm
+[ $confirm == 'y' ] || [ $confirm == 'Y' ]  && /bin/rm -rf ${trash_path}/*
+}
+
+
+alias s4cut=s4Remove
+s4Remove()
+{
+export s4name_org=$@
+s4name_new=${s4name_org%\.*}_noedge.png
+convert -trim +repage $s4name_org $s4name_new && rm $s4name_org
+}
